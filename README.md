@@ -1,4 +1,4 @@
-# Cricket Analytics: End-to-End Data Engineering & Analytics Pipeline
+# Cricket Analytics: End-to-End Data Engineering and Analytics Pipeline
 
 An end-to-end cricket data engineering and analytics project built using **Databricks, PySpark, and Power BI**. The project processes historical and incremental cricket data through a Bronze–Silver–Gold architecture and makes the resulting datasets available for interactive analysis.
 
